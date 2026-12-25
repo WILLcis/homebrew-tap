@@ -5,21 +5,21 @@
 class Deepdog < Formula
   desc "deepdog CLI — local agent runtime and management tool for the deepdog platform"
   homepage "https://github.com/WILLcis/deepdog"
-  version "0.3.157"
+  version "0.3.158"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.157/deepdog-bios-cli-0.3.157-darwin-amd64.tar.gz"
-      sha256 "78685b34b6c6076114c36311002b755c26f6bb3e5182c1207c202381ce8901c8"
+      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.158/deepdog-bios-cli-0.3.158-darwin-amd64.tar.gz"
+      sha256 "e6cf78ebc3886c91a08b2e4b982e0685bde2f1770f58258dfee2d68a8208f7c0"
 
       define_method(:install) do
         bin.install "deepdog"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.157/deepdog-bios-cli-0.3.157-darwin-arm64.tar.gz"
-      sha256 "e5c9ada00df1269d8da8e8e58c4c36cc7d0a404520fa95e8e5e58f5ab25a2d93"
+      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.158/deepdog-bios-cli-0.3.158-darwin-arm64.tar.gz"
+      sha256 "9677f1106121e2dcf16738aba5d05eddb7d6702affa41fcd60e3fb98839bd73d"
 
       define_method(:install) do
         bin.install "deepdog"
@@ -29,15 +29,15 @@ class Deepdog < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.157/deepdog-bios-cli-0.3.157-linux-amd64.tar.gz"
-      sha256 "7adfbf934022d624c7edfe741571993762f3535899de94c4c4d94d8c0f9e5683"
+      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.158/deepdog-bios-cli-0.3.158-linux-amd64.tar.gz"
+      sha256 "d489d03fbd52502e45874f97b171f512d80b12b65fb9a2cfa4cc0d6420b316d7"
       define_method(:install) do
         bin.install "deepdog"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.157/deepdog-bios-cli-0.3.157-linux-arm64.tar.gz"
-      sha256 "51b1d7cb15620988b5c78e3a5879affe2a862564460494dbedc620dab50ca240"
+      url "https://github.com/WILLcis/deepdog-BIOS/releases/download/v0.3.158/deepdog-bios-cli-0.3.158-linux-arm64.tar.gz"
+      sha256 "d6f50c4a8c03474e6da317b8387daee725aa95a371d4c59307c145a5a67ddb4e"
       define_method(:install) do
         bin.install "deepdog"
       end
